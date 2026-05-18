@@ -13,9 +13,9 @@
 > **IJCAI-ECAI 2026 Special Track on Human-Centred Artificial Intelligence.**
 > This repository contains the data and the code described in the paper
 > *"Test-Time User Alignment via Bayesian Population Guidance in Subjective Tasks"*
-> by Hoe Sung Ryu, to appear in the *Proceedings of the IJCAI-ECAI 2026
+> byHoe Sung Ryu, June Christoph Kang, and Christian Wallraven, to appear in the *Proceedings of the IJCAI-ECAI 2026
 > Special Track on: Human-Centred Artificial Intelligence — Multidisciplinary
-> Contours and Challenges of Next-Generation AI Research and Applications.*
+> Contours and Challenges of Next-Generation AI Research and Applications.,https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-human-centred-ai/*
 
 <!-- Before pushing to GitHub: replace `your-org` and `pgbc` below with your final
      GitHub org and repository names (find-and-replace). -->
