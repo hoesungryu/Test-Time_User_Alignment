@@ -157,7 +157,7 @@ This work uses three publicly available subjective-rating benchmarks. Please con
 ```bibtex
 @inproceedings{ryu2026pgbc,
   title     = {Test-Time User Alignment via Bayesian Population Guidance in Subjective Tasks},
-  author    = {Ryu, Hoe Sung},
+  author    = {Hoe Sung Ryu, June Christoph Kang, and Christian Wallraven},
   booktitle = {Proceedings of the 35th International Joint Conference on Artificial Intelligence
                and the 28th European Conference on Artificial Intelligence (IJCAI-ECAI 2026),
                Special Track on Human-Centred Artificial Intelligence},
