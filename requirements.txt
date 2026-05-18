@@ -1,0 +1,17 @@
+# Core (PGBC standalone)
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+
+# Full reproduction pipeline (datasets / LLM inference / configs)
+torch>=2.1
+transformers>=4.44
+datasets>=2.20
+accelerate
+hydra-core>=1.3
+omegaconf>=2.3
+pyarrow
+python-dotenv
+pyyaml
+tqdm
+scikit-learn

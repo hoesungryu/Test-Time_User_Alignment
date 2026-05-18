@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+
+# data + outputs (regenerable)
+data/raw/
+data/processed/
+data/fm_stats/
+data/predictions/
+data/results/
+outputs/
+logs/
+
+# editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
